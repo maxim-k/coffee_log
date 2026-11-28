@@ -50,7 +50,9 @@ Pour-over`, `Brew - Espresso` or `Brew - Cafe`, and keep its property order.
   trailing `.0`.
 - `Grind` holds the dial as set (`1-0-5`). Derive nothing from it.
 - `Pour` is the user's rough split of the water, so it need not add up to `Water
-  weight (g)`. Never flag the gap.
+  weight (g)`. Never flag the gap. Copy it only from a brew of the same Bag.
+  When the source brew is another Bag's, leave `Pour` empty unless the user
+  gives it.
 - "Drawdown" means `Total time`.
 - A property neither the source nor the user fills stays empty.
 
