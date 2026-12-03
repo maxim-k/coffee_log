@@ -47,7 +47,8 @@ Pour-over`, `Brew - Espresso` or `Brew - Cafe`, and keep its property order.
 - `Ratio` is the one derived property. When `Dose (g)` changes, or `Water
   weight (g)` for a pour-over or `Yield (g)` for an espresso, recalculate it
   as `1:<water or yield ÷ dose>`. Round it to one decimal place and drop a
-  trailing `.0`.
+  trailing `.0`. A ratio the user states stays as said, even when the weights
+  give a slightly different one.
 - `Grind` holds the dial as set (`1-0-5`). Derive nothing from it.
 - `Pour` is the user's rough split of the water, so it need not add up to `Water
   weight (g)`. Never flag the gap. Copy it only from a brew of the same Bag.
