@@ -5,7 +5,7 @@ Product page: https://flowerchildcoffee.com/products/erika-tellez-pink-bourbon
 Photo: "[[Flower Child Coffee – Erika Tellez Pink Bourbon – 2026-11-16.jpg]]"
 Roast date: 2026-11-16
 Open date:
-Bag size (g):
+Bag size (g): 250
 Price paid ($): 26.5
 Rating:
 Producer: "[[Erika Tellez]]"
