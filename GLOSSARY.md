@@ -56,7 +56,9 @@ _Avoid_: Grind size (a Grind setting means nothing without its Grinder)
 
 **True zero**:
 The Click position where a Grinder's burrs just touch, counted from the
-Grinder's own 0 mark; negative when it sits before the mark (my A2's is −7).
+Grinder's own 0 mark; negative when it sits before the mark. It may lie past
+the dial's stop and be extrapolated: my A2 stops at −7, and its true zero is
+about −40.
 _Avoid_: Zero point, burr touch (when meaning the dial's 0 mark)
 
 **Click**:
@@ -67,7 +69,7 @@ _Avoid_: Step, notch
 The real distance between a Grinder's burrs. It is the only measure that
 compares across Grinders, and it can differ from how far the adjustment
 moves the burr: on my A2 one Click moves the burr 18 µm but changes the Burr
-gap by roughly 9 µm, assuming a 30° burr angle.
+gap by roughly 9.4 µm.
 _Avoid_: Grind size, burr travel
 
 **Brewer**:
