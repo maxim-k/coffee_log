@@ -140,7 +140,8 @@ views:
       and:
         - 'file.inFolder("Grinders")'
         - or:
-            - 'note["Burr type"].isEmpty()'
+            - 'note["Burr size (mm)"].isEmpty()'
+            - 'note["Burr shape"].isEmpty()'
             - 'note["True zero"].isEmpty()'
             - 'note["Clicks per rotation"].isEmpty()'
             - 'note["Clicks per number"].isEmpty()'
@@ -148,7 +149,8 @@ views:
             - 'note["Burr gap per click (µm)"].isEmpty()'
     order:
       - file.name
-      - note.Burr type
+      - note.Burr size (mm)
+      - note.Burr shape
       - note.True zero
       - note.Clicks per rotation
       - note.Clicks per number
