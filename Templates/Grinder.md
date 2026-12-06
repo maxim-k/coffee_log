@@ -1,5 +1,6 @@
 ---
-Burr type:
+Burr size (mm):
+Burr shape:
 True zero:
 Clicks per rotation:
 Clicks per number:
