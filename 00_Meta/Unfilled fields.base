@@ -67,6 +67,7 @@ views:
             - 'note["Total time"].isEmpty()'
             - 'note["Pour"].isEmpty()'
             - 'note["Rating"].isEmpty()'
+            - 'note["Tasting notes"].isEmpty()'
     order:
       - file.name
       - note.Bag
@@ -82,6 +83,7 @@ views:
       - note.Total time
       - note.Pour
       - note.Rating
+      - note.Tasting notes
   - type: table
     name: Roasters
     filters:

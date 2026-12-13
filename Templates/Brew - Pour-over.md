@@ -13,6 +13,7 @@ Temperature (°C):
 Total time:
 Pour:
 Rating:
+Tasting notes:
 ---
 
 # {{title}}
