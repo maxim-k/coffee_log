@@ -5,6 +5,7 @@ Type:
 Location:
 Price paid ($):
 Rating:
+Tasting notes:
 ---
 
 # {{title}}

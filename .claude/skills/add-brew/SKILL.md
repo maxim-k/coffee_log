@@ -7,7 +7,8 @@ description: Create a Brew note for a cup the user just made or had, copying the
 
 A Brew is one cup (see `GLOSSARY.md`). The user says only what changed, so a
 new Brew repeats the last one of its Bag. Every property the user leaves out
-keeps the source brew's value. `Rating` and comments are never copied.
+keeps the source brew's value. `Rating`, `Tasting notes` and comments are
+never copied.
 
 ## 1. Gather the input
 
@@ -55,6 +56,8 @@ Pour-over`, `Brew - Espresso` or `Brew - Cafe`, and keep its property order.
   When the source brew is another Bag's, leave `Pour` empty unless the user
   gives it.
 - "Drawdown" means `Total time`.
+- `Tasting notes` are what the user tasted in this cup, so they are never
+  copied. Write and link them by the `Tasting notes` rules in `add-bag`.
 - A property neither the source nor the user fills stays empty.
 
 Name the note `Brews/YYYY-MM-DD - N.md`, where N is 1 plus the number of

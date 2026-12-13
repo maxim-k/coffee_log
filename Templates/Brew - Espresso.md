@@ -14,6 +14,7 @@ Pressure (bar):
 Time (s):
 Type:
 Rating:
+Tasting notes:
 ---
 
 # {{title}}
