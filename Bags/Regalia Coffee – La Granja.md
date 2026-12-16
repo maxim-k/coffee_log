@@ -5,8 +5,8 @@ Product page: https://regaliacoffee.com/products/la-granja
 Photo: "[[Regalia Coffee – La Granja.jpg]]"
 Roast date:
 Open date:
-Bag size (g):
-Price paid ($):
+Bag size (g): 300
+Price paid ($): 29
 Rating:
 Producer: "[[Guiliar Pérez Cuéllar]]"
 Country: Colombia

@@ -5,8 +5,8 @@ Product page: https://regaliacoffee.com/products/kanzu-lot-19
 Photo: "[[Regalia Coffee – Kanzu Lot 19.png]]"
 Roast date:
 Open date:
-Bag size (g):
-Price paid ($):
+Bag size (g): 300
+Price paid ($): 24
 Rating:
 Producer: "[[Kanzu Washing Station]]"
 Country: Rwanda
